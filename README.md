@@ -8,14 +8,6 @@ It reads a CSV of meter readings and prints:
 - meters with low battery
 
 ## Run it
-
-```
 python meter.py readings.csv
-```
 
 ## Tests
-
-```
-pip install pytest
-pytest
-```
